@@ -14,8 +14,8 @@
 // a character next to the middle of the window, 曰 or 而. If the phone filming it turned,
 // the clip turns with it, so the picture stays upright, and grows or shrinks to fit the
 // window the other way round. Last the dark closes in on the lines of the page's text, like
-// a censor's bars, which then slide off them; on the Chinese page, whose text is a poem, the
-// dark pales into fog instead, which a long wind clears as the poem condenses out of it.
+// a censor's bars, which then slide off them; on the Chinese page, written with the brush,
+// the dark pales into fog instead, which a long wind clears as the text condenses out of it.
 //
 // The characters are glyphs of the brush font Ma Shan Zheng (assets/js/calligraphy.js),
 // drawn on a canvas. Each bit of a character's ink shows once a brush, moving along the
@@ -37,12 +37,12 @@
   /* Turning to the page in the other language (_pages/zh/trivia.md for this one, and
      back) through the key under Trivia in the menu, made of the word's strokes
      (assets/js/strokes.js, which tells of it with the event "pageturn"). Each way has its
-     weather from the poem, 青玉案. To the poem, mist drifts in over the English lines,
-     which dissolve into it, until the page is all fog; the poem's page opens in that fog,
-     and a long wind from the left tears it away in streaks while the poem condenses out of
-     the clear air, line by line (长风破雾云烟幻). Back to English, a tide runs up the page
-     and washes the poem out (浪拍岸); the English page opens deep in it, and as it draws
-     back down it leaves the English lines behind, top line first.
+     weather from 青玉案, the ci the Chinese page first had. To Chinese, mist drifts in over
+     the English lines, which dissolve into it, until the page is all fog; the Chinese page
+     opens in that fog, and a long wind from the left tears it away in streaks while its
+     text condenses out of the clear air, line by line (长风破雾云烟幻). Back to English, a
+     tide runs up the page and washes the Chinese out (浪拍岸); the English page opens deep
+     in it, and as it draws back down it leaves the English lines behind, top line first.
 
      The page turned to knows from sessionStorage ("trivia-turned", its own address), which
      the script in _layouts/trivia.html reads before anything shows, and skips its opening;
@@ -246,7 +246,7 @@
     layer.pen.putImageData(layer.image, 0, 0);
   }
 
-  // Leaving the English page for the poem's: mist blown in from the left in patches,
+  // Leaving the English page for the Chinese: mist blown in from the left in patches,
   // thicker and thicker, and each letter dissolving into it as it comes, carried off a
   // little on the wind, until the page is all fog, even. Resolves then.
   function fogIn() {
@@ -282,11 +282,12 @@
     }, null, moves);
   }
 
-  // The poem's page out of the fog: the window all fog at first, or, as the opening ends,
+  // The Chinese page out of the fog: the window all fog at first, or, as the opening ends,
   // all dark, which pales into fog (over the menu too, as the opening was: over); the fog
   // stirs, then a long wind from the left tears it away to the right in streaks, and the
-  // poem condenses out of the clear air, line by line, each from its start, 唯有真解在
-  // last. Resolves once the poem is all there, or once stopped() says it's no longer wanted.
+  // text condenses out of the clear air, line by line, each from its start, the name under
+  // it last. Resolves once the text is all there, or once stopped() says it's no longer
+  // wanted.
   async function clearFog(over, stopped) {
     const STIR = over ? 900 : 300;  // the dark paling, or the fog stirring, before the wind
     const WIND = 1300;              // the wind's way across the window
@@ -457,8 +458,8 @@
     pen.stroke();
   }
 
-  // Leaving the poem's page for the English one: a tide runs up the page from the bottom
-  // and washes the poem out, each character rocked a moment under the water before it
+  // Leaving the Chinese page for the English one: a tide runs up the page from the bottom
+  // and washes the text out, each character rocked a moment under the water before it
   // goes, until the window is all deep water, even. Resolves then.
   function tideIn() {
     const TIME = 1150;
@@ -554,7 +555,7 @@
     event.detail.wait(leaving);
   });
 
-  // Arriving: out of the fog to the poem, or out of the tide to the English page; or, when
+  // Arriving: out of the fog to the Chinese page, or out of the tide to the English; or, when
   // the system asks for less motion, the text just fades in.
   async function arrive() {
     if (!text || reduceMotion) {
@@ -1211,7 +1212,7 @@
 
   let bars = [];
 
-  // The box of each line of the page's text, the name under the quotation too, in the
+  // The box of each line of the page's text, the names under the quotations too, in the
   // window.
   function lines() {
     const range = document.createRange();
@@ -1289,7 +1290,7 @@
     const leaving = [intro].concat(bars, cover && cover.canvas ? [cover.canvas] : []).filter(function (element) {
       return element.isConnected;
     });
-    if (cover) {  // the poem's characters, each by itself as they condensed, back as they were
+    if (cover) {  // the Chinese characters, each by itself as they condensed, back as they were
       cover.restore();
       cover = null;
     }
@@ -1395,7 +1396,7 @@
     following = false;
     cancelAnimationFrame(drawing);
     if (chinese) {
-      // The poem's page: the dark pales into fog, which the wind clears, as when the key
+      // The Chinese page: the dark pales into fog, which the wind clears, as when the key
       // turns to it.
       const clearing = clearFog(true, function () {
         return finished;

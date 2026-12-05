@@ -99,9 +99,9 @@ wide bird clip's hardly moved). `arm` makes the hair on the arm in that first cl
 plain (where and when: `arm` in the script), and `side` turns a part filmed with the phone
 on its side back upright, which makes the clip wide.
 
-The page is in Chinese too, at `/zh/trivia/` (`_pages/zh/trivia.md`, with `lang: zh-CN`): a ci
-to the tune 青玉案, written with the same brush (`brush: true` in its front matter, so the
-font comes with the poem's characters; edit the poem and they follow). On a Chinese page the
+The page is in Chinese too, at `/zh/trivia/` (`_pages/zh/trivia.md`, with `lang: zh-CN`): the
+same quotation in Chinese, written with the same brush (`brush: true` in its front matter, so
+the font comes with the page's characters; edit the text and they follow). On a Chinese page the
 menu is in Chinese too, with the brush (`zh:` in `_data/navigation.yml`: 研究, 游记, 模型,
 杂记), and still leads to the English pages, but for the page itself.
 
@@ -109,11 +109,11 @@ Neither page shows the way to the other. Rest the pointer on Trivia in the menu,
 of its T, the dot of its i and the two strokes of its v come out of the word and make 文
 under it, in a small round button; on the Chinese page, the 横, 撇 and 点 of the 木 in 杂
 make A. On a phone, a long press on the entry does it. Clicked, the strokes make the other
-sign (文 from 杂记 takes the dot of 记 too) as the page turns, each way in weather from the
-poem. To the poem, mist drifts in over the English lines until the page is all fog; the
-Chinese page opens in it, and a long wind tears it away in streaks while the poem condenses
-out of the clear air line by line (长风破雾云烟幻). Back to English, a tide runs up the page
-and washes the poem out; the English page opens deep in it, and as it draws back down it
+sign (文 from 杂记 takes the dot of 记 too) as the page turns, each way in weather from 青玉案,
+the ci the Chinese page first had. To Chinese, mist drifts in over the English lines until the
+page is all fog; the Chinese page opens in it, and a long wind tears it away in streaks while
+its text condenses out of the clear air line by line (长风破雾云烟幻). Back to English, a tide
+runs up the page and washes the Chinese out; the English page opens deep in it, and as it draws back down it
 leaves the lines behind, top line first. Meanwhile the menu turns to the other language
 from the left, each label dissolving as the other condenses in its place, and on Trivia the
 strokes of one word give way to the other's making the same sign, so the other page opens

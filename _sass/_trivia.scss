@@ -146,7 +146,7 @@ html.trivia-intro-open {
 }
 
 /*
-   The page: its line in the middle of the window, and the quotation it ends on
+   The page: its quotation in the middle of the window
    ========================================================================== */
 
 .trivia {
@@ -188,22 +188,12 @@ html.trivia-intro-open {
     margin: 0;
     text-wrap: pretty;
   }
-
-  /* Chinese breaks only after its punctuation, so a line ends with a phrase, and its
-     lines are evened out, so the last isn't left with a word or two. */
-  &:lang(zh) {
-    word-break: keep-all;
-
-    p {
-      text-wrap: balance;
-    }
-  }
 }
 
-/* The quotation, on lines of its own under the page's own words: further in, in italics,
-   its opening quotation mark hanging in the margin, the name under it. */
+/* The quotation, the page's text: in italics, its opening quotation mark hanging in the
+   margin, the name under it, and the date after the name kept on one line. */
 .trivia__quote {
-  margin: 0.7em 0 0 1.6em;
+  margin: 0;
   font-style: italic;
 
   p {
@@ -219,38 +209,28 @@ html.trivia-intro-open {
     text-transform: uppercase;
   }
 
-  @media (max-width: 560px) {
-    margin-left: 0.9em;
-  }
-}
-
-/* The Chinese page's poem, a ci to the tune 青玉案 (_pages/zh/trivia.md), in the middle:
-   written with the brush that writes Laozi's words in the opening, under the tune's name
-   in small letters, as the English page has the name under its quotation. Each half on
-   its own, each sentence in it on a line of its own; one too long for the window goes on
-   after a comma, further in. */
-.trivia__poem {
-  width: fit-content;
-  max-width: 100%;
-  font-family: var(--brush);
-  line-height: 1.7;
-
-  .trivia__tune {
-    margin-bottom: 1.3em;
-    color: var(--muted);
-    font-family: var(--song);
-    font-size: 15px;
-    letter-spacing: 0.4em;
-  }
-}
-
-.trivia__stanza {
-  & + & {
-    margin-top: 0.8em;
+  time {
+    white-space: nowrap;
   }
 
-  p {
-    padding-left: 1em;
-    text-indent: -1em;
+  /* On the Chinese page (_pages/zh/trivia.md): written with the brush that writes
+     Laozi's words in the opening, its lines filled out to both edges, as Chinese prose is
+     set, the quotation mark not hanging; the name and date in small letters. */
+  &:lang(zh) {
+    font-family: var(--brush);
+    font-style: normal;
+    line-height: 1.7;
+    text-align: justify;
+
+    p {
+      text-indent: 0;
+    }
+
+    footer {
+      font-family: var(--song);
+      font-size: 15px;
+      letter-spacing: 0.12em;
+      text-transform: none;
+    }
   }
 }

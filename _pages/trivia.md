@@ -5,14 +5,13 @@ permalink: /trivia/
 clips:  # the clip that opens the page, on a screen taller than it is wide and on a wider one
   tall: 2020-10-15-feeding-a-squirrel  # or 2024-09-02-feeding-a-bird, once made again (README.md)
   wide: 2024-09-02-feeding-a-bird-wide
-excerpt: "This page contains mysterious material not beknown to your present interlocutor himself."
+excerpt: "Although one does not seek any particular degree, one has devoted oneself to one’s community."
 translation: /zh/trivia/  # the page in Chinese, which the key under Trivia in the menu leads to
 ---
 
 <div class="trivia__text">
-  <p>This page contains mysterious material not beknown to your present interlocutor himself, as</p>
   <blockquote class="trivia__quote">
-    <p>“He that would keep a secret must keep it secret that he hath a secret to keep.”</p>
-    <footer>— Sir Francis Bacon</footer>
+    <p>“Although one does not seek any particular degree, one has devoted oneself to one’s community. If one’s committee were to persuade one that obtaining the PhD is the best way to serve, then one might reluctantly accept the responsibility, regardless of what one’s private wishes might be.”</p>
+    <footer>— Ziyi Zhang, <time datetime="2027-11-16">November 16, 2027</time></footer>
   </blockquote>
 </div>
