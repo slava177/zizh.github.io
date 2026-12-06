@@ -16,6 +16,6 @@ excerpt: "虽然一个人不追求具体的学位，但他已经把生命奉献�
 <div class="trivia__text">
   <blockquote class="trivia__quote">
     <p>“虽然一个人不追求具体的学位，但他已经把生命奉献给了社会事业。如果答辩委员会觉得获得这个PhD是服务社会的最好方式，那他也只能勉为其难地接受，而无论他自身意愿为何。”</p>
-    <footer>——张子毅，<time datetime="2027-11-16">2027年11月16日</time></footer>
+    <footer>——张子毅，<time datetime="2026-11-16">2026年11月16日</time></footer>
   </blockquote>
 </div>
