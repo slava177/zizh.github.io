@@ -13,12 +13,12 @@ education:
     when: "2021"
 
 experience:
-  - when: Present
-    role: Software Engineer
-    where: Google
+  - when: 2027–Present
+    role: Software Engineer (Gmail Ads)
+    where: Google LLC, Mountain View, CA
   - when: Summer 2026
     role: Software Engineer Intern (Gmail Ads)
-    where: Google LLC, Sunnyvale, CA
+    where: Google LLC, Mountain View, CA
     points:
       - Built an LLM-based agentic system to adjust bidding parameters produced by the hidden distribution model for impressions.
       - By modeling bidding as a Markov Decision Process, the system aims to use the LLM's reasoning ability to adjust the range of maximal bidding prices on a daily basis.
