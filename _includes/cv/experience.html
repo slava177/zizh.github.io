@@ -1,6 +1,6 @@
 {% comment %}
   Jobs from _data/cv.yml: when at the left, then the role and place and the points. With
-  brief=true (the home page) only the first point of each.
+  brief=true (the home page) only the first point of each. A job can have no points.
 {% endcomment %}
 
 <ul class="timeline">
@@ -9,7 +9,8 @@
       <span class="timeline__when">{{ job.when }}</span>
       <div class="timeline__what">
         <strong>{{ job.role }}</strong>, {{ job.where }}
-        {% if include.brief %}
+        {% if job.points == nil %}
+        {% elsif include.brief %}
           <p>{{ job.points | first | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
         {% else %}
           <ul>

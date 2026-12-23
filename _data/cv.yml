@@ -4,7 +4,7 @@
 education:
   - degree: Ph.D. in Electrical and Computer Engineering
     school: Carnegie Mellon University
-    when: expected Jan 2027
+    when: Jan 2027
   - degree: M.S. in Computer Science
     school: Duke University
     when: "2022"
@@ -13,6 +13,9 @@ education:
     when: "2021"
 
 experience:
+  - when: Present
+    role: Software Engineer
+    where: Google
   - when: Summer 2026
     role: Software Engineer Intern (Gmail Ads)
     where: Google LLC, Sunnyvale, CA

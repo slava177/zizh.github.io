@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Ziyi Zhang"
-excerpt: "PhD student in Electrical and Computer Engineering at Carnegie Mellon University, working on stochastic control, reinforcement learning and diffusion models."
+excerpt: "Software engineer at Google, with a PhD in Electrical and Computer Engineering from Carnegie Mellon University. Research in stochastic control, reinforcement learning and diffusion models."
 redirect_from:
   - /about/
   - /about.html
@@ -23,7 +23,7 @@ sections:
 <section class="section prose" id="about" markdown="1">
 <h2 class="section__title">About Me</h2>
 
-I am a fifth-year PhD student at Carnegie Mellon University studying Electrical and Computer Engineering, advised by Prof. [Guannan Qu](https://www.guannanqu.com/) and Prof. Yorie Nakahira. I obtained my M.S. degree at Duke University in Computer Science in 2022. I obtained my B.S. degree in Honors math and computer science at University of Michigan, Ann Arbor, in 2021.
+I am a software engineer at Google. I obtained my PhD degree in Electrical and Computer Engineering at Carnegie Mellon University in January 2027, advised by Prof. [Guannan Qu](https://www.guannanqu.com/) and Prof. Yorie Nakahira. I obtained my M.S. degree at Duke University in Computer Science in 2022. I obtained my B.S. degree in Honors math and computer science at University of Michigan, Ann Arbor, in 2021.
 
 My current research interests are in stochastic control, reinforcement learning, and diffusion models. I study how to learn and control unknown dynamical systems with provable guarantees, and I work on both the theory and the applications of diffusion models, from their convergence on manifolds to topology-aware 3D generation. More broadly, I am interested in graph theory, algebraic topology and their applications in machine learning.
 

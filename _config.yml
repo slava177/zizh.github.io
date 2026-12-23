@@ -4,7 +4,7 @@
 locale                   : "en-US"
 title                    : "Ziyi Zhang's Homepage"
 title_separator          : "-"
-description              : "ECE PhD at Carnegie Mellon University"   # for search engines, unless a page has its own excerpt
+description              : "Software engineer at Google, with a PhD in ECE from Carnegie Mellon University"   # for search engines, unless a page has its own excerpt
 url                      : https://ziyi-zhang.com
 baseurl                  : ""   # the subpath of the site, e.g. "/blog"
 repository               : "slava177/zizh.github.io"
@@ -14,8 +14,8 @@ repository               : "slava177/zizh.github.io"
 author:
   avatar           : "profile_photo.jpg"   # in images/
   name             : "Ziyi Zhang"
-  position         : "PhD Student"
-  employer         : "Carnegie Mellon University"
+  position         : "Software Engineer"
+  employer         : "Google"
   email            : "ziyizhan@andrew.cmu.edu"
   googlescholar    : "https://scholar.google.com/citations?user=w4qggFUAAAAJ"
   orcid            : "https://orcid.org/0000-0001-6173-4524"

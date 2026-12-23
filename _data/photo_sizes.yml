@@ -145,6 +145,11 @@ travel:
   2026-08-19-easter-island-ahu-tongariki: [1600, 1200]
   2026-08-21-easter-island-sunrise: [1200, 1600]
   2026-11-07-pittsburgh-aviary-condors: [900, 1600]
+  2026-12-16-meteor-crater: [1600, 1200]
+  2026-12-16-montezuma-castle: [1600, 1200]
+  2026-12-16-montezuma-well: [1600, 1200]
+  2026-12-16-sedona-cathedral-rock: [1600, 1200]
+  2026-12-16-sedona-coffeepot-rock: [1600, 1200]
 
 models:
   2017-10-12-wooden-lamp: [1200, 1600]

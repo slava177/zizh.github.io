@@ -901,3 +901,37 @@
   subtitle: National Aviary, Pittsburgh, Pennsylvania, USA
   date: November 2026
   description: Two young condors at the glass, not yet black and white like the adults. Andean condors are among the largest flying birds, with wings up to 3.3 meters across.
+
+- file: 2026-12-16-meteor-crater
+  title: Meteor Crater
+  subtitle: Near Winslow, Arizona, USA
+  date: December 2026
+  description: Left by an iron-nickel asteroid about 50,000 years ago, nearly 1.2 kilometers across and some 170 meters deep.
+  crop: 50% 100%
+
+- file: 2026-12-16-montezuma-well
+  title: Montezuma Well
+  subtitle: Montezuma Castle National Monument, Arizona, USA
+  date: December 2026
+  description: A limestone sinkhole filled by springs, with Sinagua dwellings built under its rim, on the left.
+  crop: 50% 100%
+
+- file: 2026-12-16-montezuma-castle
+  title: Montezuma Castle
+  subtitle: Camp Verde, Arizona, USA
+  date: December 2026
+  description: A cliff dwelling the Sinagua people began in the early 1100s and left around 1400.
+  crop: 50% 100%
+
+- file: 2026-12-16-sedona-coffeepot-rock
+  title: Coffeepot Rock
+  subtitle: Sedona, Arizona, USA
+  date: December 2026
+  description: Seen from Soldiers Pass Road, and named for its shape.
+  crop: 50% 0%
+
+- file: 2026-12-16-sedona-cathedral-rock
+  title: Cathedral Rock
+  subtitle: Sedona, Arizona, USA
+  date: December 2026
+  description: Against the afternoon sun, under crossing contrails.
